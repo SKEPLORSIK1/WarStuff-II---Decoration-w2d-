@@ -1,0 +1,1900 @@
+{
+  "mod_elements": [
+    {
+      "name": "WarStuffIIDecorations",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "war_stuff_ii_decorations",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Bone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/bone.json",
+          "src/main/resources/data/w2d/loot_table/blocks/bone.json",
+          "src/main/resources/assets/w2d/models/item/bone.json",
+          "src/main/java/wdeco/block/BoneBlock.java",
+          "src/main/resources/assets/w2d/blockstates/bone.json"
+        ]
+      }
+    },
+    {
+      "name": "Barrel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "barrel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/barrel.json",
+          "src/main/resources/assets/w2d/models/block/barrel.json",
+          "src/main/java/wdeco/block/BarrelBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/barrel.json",
+          "src/main/resources/assets/w2d/blockstates/barrel.json"
+        ]
+      }
+    },
+    {
+      "name": "Sink",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sink",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/SinkBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/sink.json",
+          "src/main/resources/assets/w2d/models/item/sink.json",
+          "src/main/resources/assets/w2d/models/block/sink.json",
+          "src/main/resources/assets/w2d/blockstates/sink.json"
+        ]
+      }
+    },
+    {
+      "name": "Toilet",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "toilet",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/toilet.json",
+          "src/main/resources/assets/w2d/blockstates/toilet.json",
+          "src/main/java/wdeco/block/ToiletBlock.java",
+          "src/main/resources/assets/w2d/models/item/toilet.json",
+          "src/main/resources/assets/w2d/models/block/toilet.json"
+        ]
+      }
+    },
+    {
+      "name": "Papers",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "papers",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/PapersBlock.java",
+          "src/main/resources/assets/w2d/models/item/papers.json",
+          "src/main/resources/data/w2d/loot_table/blocks/papers.json",
+          "src/main/resources/assets/w2d/blockstates/papers.json",
+          "src/main/resources/assets/w2d/models/block/papers.json"
+        ]
+      }
+    },
+    {
+      "name": "WarStuffIIBlocks",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "war_stuff_ii_blocks",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Fcamo",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/fcamo.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamo.json",
+          "src/main/resources/assets/w2d/models/item/fcamo.json",
+          "src/main/java/wdeco/block/FcamoBlock.java",
+          "src/main/resources/assets/w2d/blockstates/fcamo.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamostairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamostairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/fcamostairs.json",
+          "src/main/resources/assets/w2d/models/item/fcamostairs.json",
+          "src/main/java/wdeco/block/FcamostairsBlock.java",
+          "src/main/resources/assets/w2d/models/block/fcamostairs.json",
+          "src/main/resources/assets/w2d/models/block/fcamostairs_outer.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamostairs.json",
+          "src/main/resources/assets/w2d/models/block/fcamostairs_inner.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamoslab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamoslab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/fcamoslab.json",
+          "src/main/java/wdeco/block/FcamoslabBlock.java",
+          "src/main/resources/assets/w2d/blockstates/fcamoslab.json",
+          "src/main/resources/assets/w2d/models/block/fcamoslab_full.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamoslab.json",
+          "src/main/resources/assets/w2d/models/block/fcamoslab.json",
+          "src/main/resources/assets/w2d/models/block/fcamoslab_top.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamotrapdoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamotrapdoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/fcamotrapdoor_top.json",
+          "src/main/resources/assets/w2d/blockstates/fcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/block/fcamotrapdoor_open.json",
+          "src/main/java/wdeco/block/FcamotrapdoorBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/block/fcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/item/fcamotrapdoor.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamodoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamodoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/fcamodoor.json",
+          "src/main/resources/assets/w2d/blockstates/fcamodoor.json",
+          "src/main/resources/assets/w2d/models/item/fcamodoor.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_bottom_left_open.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_bottom_left.json",
+          "src/main/java/wdeco/block/FcamodoorBlock.java",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_top_right_open.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_top_left_open.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_top_left.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_bottom_right.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_bottom_right_open.json",
+          "src/main/resources/assets/w2d/models/block/fcamodoor_top_right.json"
+        ]
+      }
+    },
+    {
+      "name": "DCamo",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "d_camo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/d_camo.json",
+          "src/main/resources/assets/w2d/models/item/d_camo.json",
+          "src/main/resources/data/w2d/loot_table/blocks/d_camo.json",
+          "src/main/resources/assets/w2d/models/block/d_camo.json",
+          "src/main/java/wdeco/block/DCamoBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Dcamostairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamostairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/dcamostairs.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamostairs.json",
+          "src/main/java/wdeco/block/DcamostairsBlock.java",
+          "src/main/resources/assets/w2d/models/block/dcamostairs_inner.json",
+          "src/main/resources/assets/w2d/blockstates/dcamostairs.json",
+          "src/main/resources/assets/w2d/models/item/dcamostairs.json",
+          "src/main/resources/assets/w2d/models/block/dcamostairs_outer.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamoslab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamoslab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/dcamoslab_top.json",
+          "src/main/java/wdeco/block/DcamoslabBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamoslab.json",
+          "src/main/resources/assets/w2d/models/block/dcamoslab.json",
+          "src/main/resources/assets/w2d/models/block/dcamoslab_full.json",
+          "src/main/resources/assets/w2d/blockstates/dcamoslab.json",
+          "src/main/resources/assets/w2d/models/item/dcamoslab.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamotrapdoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamotrapdoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/dcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/item/dcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/block/dcamotrapdoor_top.json",
+          "src/main/resources/assets/w2d/blockstates/dcamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/block/dcamotrapdoor_open.json",
+          "src/main/java/wdeco/block/DcamotrapdoorBlock.java",
+          "src/main/resources/assets/w2d/models/block/dcamotrapdoor.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamodoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamodoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/dcamodoor.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_top_right.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_bottom_left_open.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_bottom_left.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamodoor.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_top_left.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_top_left_open.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_top_right_open.json",
+          "src/main/java/wdeco/block/DcamodoorBlock.java",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_bottom_right_open.json",
+          "src/main/resources/assets/w2d/models/item/dcamodoor.json",
+          "src/main/resources/assets/w2d/models/block/dcamodoor_bottom_right.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamo",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamo",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/ScamoBlock.java",
+          "src/main/resources/assets/w2d/models/item/scamo.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamo.json",
+          "src/main/resources/assets/w2d/models/block/scamo.json",
+          "src/main/resources/assets/w2d/blockstates/scamo.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamostairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamostairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/scamostairs_outer.json",
+          "src/main/resources/assets/w2d/blockstates/scamostairs.json",
+          "src/main/resources/assets/w2d/models/block/scamostairs.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamostairs.json",
+          "src/main/resources/assets/w2d/models/block/scamostairs_inner.json",
+          "src/main/java/wdeco/block/ScamostairsBlock.java",
+          "src/main/resources/assets/w2d/models/item/scamostairs.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamoslab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamoslab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/scamoslab_full.json",
+          "src/main/resources/assets/w2d/blockstates/scamoslab.json",
+          "src/main/resources/assets/w2d/models/block/scamoslab_top.json",
+          "src/main/resources/assets/w2d/models/block/scamoslab.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamoslab.json",
+          "src/main/resources/assets/w2d/models/item/scamoslab.json",
+          "src/main/java/wdeco/block/ScamoslabBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Scamotrapdoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamotrapdoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/scamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/item/scamotrapdoor.json",
+          "src/main/java/wdeco/block/ScamotrapdoorBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/scamotrapdoor.json",
+          "src/main/resources/assets/w2d/models/block/scamotrapdoor_open.json",
+          "src/main/resources/assets/w2d/models/block/scamotrapdoor_top.json",
+          "src/main/resources/assets/w2d/blockstates/scamotrapdoor.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamodoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamodoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/scamodoor.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_top_left_open.json",
+          "src/main/resources/assets/w2d/models/item/scamodoor.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamodoor.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_bottom_right_open.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_top_right.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_bottom_right.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_bottom_left.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_top_right_open.json",
+          "src/main/resources/assets/w2d/models/block/scamodoor_bottom_left_open.json",
+          "src/main/java/wdeco/block/ScamodoorBlock.java",
+          "src/main/resources/assets/w2d/models/block/scamodoor_top_left.json"
+        ]
+      }
+    },
+    {
+      "name": "FGrid",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "f_grid",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/f_grid.json",
+          "src/main/resources/assets/w2d/models/item/f_grid.json",
+          "src/main/resources/assets/w2d/blockstates/f_grid.json",
+          "src/main/resources/assets/w2d/models/block/f_grid.json",
+          "src/main/java/wdeco/block/FGridBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "DGrid",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "d_grid",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/d_grid.json",
+          "src/main/resources/data/w2d/loot_table/blocks/d_grid.json",
+          "src/main/resources/assets/w2d/models/item/d_grid.json",
+          "src/main/java/wdeco/block/DGridBlock.java",
+          "src/main/resources/assets/w2d/blockstates/d_grid.json"
+        ]
+      }
+    },
+    {
+      "name": "SGrid",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "s_grid",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/s_grid.json",
+          "src/main/resources/assets/w2d/models/block/s_grid.json",
+          "src/main/resources/assets/w2d/blockstates/s_grid.json",
+          "src/main/java/wdeco/block/SGridBlock.java",
+          "src/main/resources/assets/w2d/models/item/s_grid.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamosandbags",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamosandbags",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/FcamosandbagsBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamosandbags.json",
+          "src/main/resources/assets/w2d/blockstates/fcamosandbags.json",
+          "src/main/resources/assets/w2d/models/item/fcamosandbags.json",
+          "src/main/resources/assets/w2d/models/block/fcamosandbags.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamosandbags",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamosandbags",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/dcamosandbags.json",
+          "src/main/java/wdeco/block/DcamosandbagsBlock.java",
+          "src/main/resources/assets/w2d/models/item/dcamosandbags.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamosandbags.json",
+          "src/main/resources/assets/w2d/models/block/dcamosandbags.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamosandbags",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamosandbags",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/scamosandbags.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamosandbags.json",
+          "src/main/resources/assets/w2d/models/item/scamosandbags.json",
+          "src/main/java/wdeco/block/ScamosandbagsBlock.java",
+          "src/main/resources/assets/w2d/models/block/scamosandbags.json"
+        ]
+      }
+    },
+    {
+      "name": "Book",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "book",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/book.json",
+          "src/main/resources/assets/w2d/models/block/book.json",
+          "src/main/resources/data/w2d/loot_table/blocks/book.json",
+          "src/main/resources/assets/w2d/blockstates/book.json",
+          "src/main/java/wdeco/block/BookBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Table",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "table",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/table.json",
+          "src/main/resources/assets/w2d/models/block/table.json",
+          "src/main/resources/assets/w2d/models/item/table.json",
+          "src/main/resources/assets/w2d/blockstates/table.json",
+          "src/main/java/wdeco/block/TableBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Extinguisher",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "extinguisher",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/extinguisher.json",
+          "src/main/resources/assets/w2d/blockstates/extinguisher.json",
+          "src/main/resources/assets/w2d/models/item/extinguisher.json",
+          "src/main/java/wdeco/block/ExtinguisherBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/extinguisher.json"
+        ]
+      }
+    },
+    {
+      "name": "GasCylinder",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gas_cylinder",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/gas_cylinder.json",
+          "src/main/java/wdeco/block/GasCylinderBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/gas_cylinder.json",
+          "src/main/resources/assets/w2d/models/item/gas_cylinder.json",
+          "src/main/resources/assets/w2d/blockstates/gas_cylinder.json"
+        ]
+      }
+    },
+    {
+      "name": "Wrench",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/wrench.json",
+          "src/main/resources/assets/w2d/blockstates/wrench.json",
+          "src/main/resources/assets/w2d/models/item/wrench.json",
+          "src/main/resources/assets/w2d/models/block/wrench.json",
+          "src/main/java/wdeco/block/WrenchBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "WoodenCrate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wooden_crate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/wooden_crate.json",
+          "src/main/resources/assets/w2d/blockstates/wooden_crate.json",
+          "src/main/java/wdeco/block/WoodenCrateBlock.java",
+          "src/main/resources/assets/w2d/models/block/wooden_crate.json",
+          "src/main/resources/data/w2d/loot_table/blocks/wooden_crate.json"
+        ]
+      }
+    },
+    {
+      "name": "Candelabrum",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candelabrum",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/candelabrum.json",
+          "src/main/resources/assets/w2d/models/block/candelabrum.json",
+          "src/main/java/wdeco/block/CandelabrumBlock.java",
+          "src/main/resources/assets/w2d/blockstates/candelabrum.json",
+          "src/main/resources/assets/w2d/models/item/candelabrum.json"
+        ]
+      }
+    },
+    {
+      "name": "WallCandelabra",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wall_candelabra",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/wall_candelabra.json",
+          "src/main/java/wdeco/block/WallCandelabraBlock.java",
+          "src/main/resources/assets/w2d/blockstates/wall_candelabra.json",
+          "src/main/resources/assets/w2d/models/item/wall_candelabra.json",
+          "src/main/resources/data/w2d/loot_table/blocks/wall_candelabra.json"
+        ]
+      }
+    },
+    {
+      "name": "Stump",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stump",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/stump.json",
+          "src/main/java/wdeco/block/StumpBlock.java",
+          "src/main/resources/assets/w2d/blockstates/stump.json",
+          "src/main/resources/assets/w2d/models/block/stump.json",
+          "src/main/resources/data/w2d/loot_table/blocks/stump.json"
+        ]
+      }
+    },
+    {
+      "name": "Candle",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/candle.json",
+          "src/main/java/wdeco/block/CandleBlock.java",
+          "src/main/resources/assets/w2d/blockstates/candle.json",
+          "src/main/resources/data/w2d/loot_table/blocks/candle.json",
+          "src/main/resources/assets/w2d/models/item/candle.json"
+        ]
+      }
+    },
+    {
+      "name": "Kitchenstove",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kitchenstove",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/kitchenstove.json",
+          "src/main/java/wdeco/block/KitchenstoveBlock.java",
+          "src/main/resources/assets/w2d/models/item/kitchenstove.json",
+          "src/main/resources/assets/w2d/blockstates/kitchenstove.json",
+          "src/main/resources/assets/w2d/models/block/kitchenstove.json"
+        ]
+      }
+    },
+    {
+      "name": "Chair1",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chair_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/chair_1.json",
+          "src/main/java/wdeco/block/Chair1Block.java",
+          "src/main/resources/assets/w2d/models/item/chair_1.json",
+          "src/main/resources/assets/w2d/blockstates/chair_1.json",
+          "src/main/resources/data/w2d/loot_table/blocks/chair_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Chair2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chair_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/chair_2.json",
+          "src/main/resources/assets/w2d/blockstates/chair_2.json",
+          "src/main/resources/assets/w2d/models/item/chair_2.json",
+          "src/main/resources/assets/w2d/models/block/chair_2.json",
+          "src/main/java/wdeco/block/Chair2Block.java"
+        ]
+      }
+    },
+    {
+      "name": "Cup",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cup",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/cup.json",
+          "src/main/resources/assets/w2d/models/block/cup.json",
+          "src/main/java/wdeco/block/CupBlock.java",
+          "src/main/resources/assets/w2d/blockstates/cup.json",
+          "src/main/resources/data/w2d/loot_table/blocks/cup.json"
+        ]
+      }
+    },
+    {
+      "name": "Cupwithwater",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cupwithwater",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/cupwithwater.json",
+          "src/main/java/wdeco/block/CupwithwaterBlock.java",
+          "src/main/resources/assets/w2d/models/item/cupwithwater.json",
+          "src/main/resources/assets/w2d/models/block/cupwithwater.json",
+          "src/main/resources/assets/w2d/blockstates/cupwithwater.json"
+        ]
+      }
+    },
+    {
+      "name": "Cupwithcoffee",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cupwithcoffee",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/cupwithcoffee.json",
+          "src/main/resources/assets/w2d/models/block/cupwithcoffee.json",
+          "src/main/java/wdeco/block/CupwithcoffeeBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/cupwithcoffee.json",
+          "src/main/resources/assets/w2d/blockstates/cupwithcoffee.json"
+        ]
+      }
+    },
+    {
+      "name": "TV",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tv",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/TVBlock.java",
+          "src/main/resources/assets/w2d/models/item/tv.json",
+          "src/main/resources/data/w2d/loot_table/blocks/tv.json",
+          "src/main/resources/assets/w2d/models/block/tv.json",
+          "src/main/resources/assets/w2d/blockstates/tv.json"
+        ]
+      }
+    },
+    {
+      "name": "Brickshards",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brickshards",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/brickshards.json",
+          "src/main/resources/data/w2d/loot_table/blocks/brickshards.json",
+          "src/main/resources/assets/w2d/models/item/brickshards.json",
+          "src/main/resources/assets/w2d/models/block/brickshards.json",
+          "src/main/java/wdeco/block/BrickshardsBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "SinkwithwaterPriShchielchkiePKMPoBloku",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sinkwithwater_pri_shchielchkie_pkm_po_bloku",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/procedures/SinkwithwaterPriShchielchkiePKMPoBlokuProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sinkwithwater",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sinkwithwater",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/sinkwithwater.json",
+          "src/main/java/wdeco/block/SinkwithwaterBlock.java",
+          "src/main/resources/assets/w2d/blockstates/sinkwithwater.json",
+          "src/main/resources/assets/w2d/models/item/sinkwithwater.json",
+          "src/main/resources/data/w2d/loot_table/blocks/sinkwithwater.json"
+        ]
+      }
+    },
+    {
+      "name": "Radio",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radio",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/radio.json",
+          "src/main/resources/data/w2d/loot_table/blocks/radio.json",
+          "src/main/resources/assets/w2d/models/block/radio.json",
+          "src/main/java/wdeco/block/RadioBlock.java",
+          "src/main/resources/assets/w2d/blockstates/radio.json"
+        ]
+      }
+    },
+    {
+      "name": "Switch",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "switch",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/switch.json",
+          "src/main/resources/assets/w2d/models/item/switch.json",
+          "src/main/resources/data/w2d/loot_table/blocks/switch.json",
+          "src/main/resources/assets/w2d/models/block/switch.json",
+          "src/main/java/wdeco/block/SwitchBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Fcamowindow",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamowindow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/fcamowindow.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fcamowindow.json",
+          "src/main/java/wdeco/block/FcamowindowBlock.java",
+          "src/main/resources/assets/w2d/models/item/fcamowindow.json",
+          "src/main/resources/assets/w2d/models/block/fcamowindow.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamowindow",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamowindow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/dcamowindow.json",
+          "src/main/java/wdeco/block/DcamowindowBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamowindow.json",
+          "src/main/resources/assets/w2d/models/block/dcamowindow.json",
+          "src/main/resources/assets/w2d/blockstates/dcamowindow.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamowindow",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamowindow",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/scamowindow.json",
+          "src/main/java/wdeco/block/ScamowindowBlock.java",
+          "src/main/resources/assets/w2d/models/block/scamowindow.json",
+          "src/main/resources/assets/w2d/models/item/scamowindow.json",
+          "src/main/resources/assets/w2d/blockstates/scamowindow.json"
+        ]
+      }
+    },
+    {
+      "name": "Canister",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "canister",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/canister.json",
+          "src/main/resources/data/w2d/loot_table/blocks/canister.json",
+          "src/main/java/wdeco/block/CanisterBlock.java",
+          "src/main/resources/assets/w2d/blockstates/canister.json",
+          "src/main/resources/assets/w2d/models/block/canister.json"
+        ]
+      }
+    },
+    {
+      "name": "Generator",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "generator",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/generator.json",
+          "src/main/resources/assets/w2d/models/block/generator.json",
+          "src/main/resources/assets/w2d/models/item/generator.json",
+          "src/main/resources/assets/w2d/blockstates/generator.json",
+          "src/main/java/wdeco/block/GeneratorBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Rocks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rocks",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/RocksBlock.java",
+          "src/main/resources/assets/w2d/blockstates/rocks.json",
+          "src/main/resources/assets/w2d/models/block/rocks.json",
+          "src/main/resources/data/w2d/loot_table/blocks/rocks.json",
+          "src/main/resources/assets/w2d/models/item/rocks.json"
+        ]
+      }
+    },
+    {
+      "name": "Bench",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bench",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/bench.json",
+          "src/main/resources/assets/w2d/models/item/bench.json",
+          "src/main/java/wdeco/block/BenchBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/bench.json",
+          "src/main/resources/assets/w2d/blockstates/bench.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamonew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamonew",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/fcamonew.json",
+          "src/main/java/wdeco/block/FcamonewBlock.java",
+          "src/main/resources/assets/w2d/blockstates/fcamonew.json",
+          "src/main/resources/assets/w2d/models/item/fcamonew.json",
+          "src/main/resources/assets/w2d/models/block/fcamonew.json"
+        ]
+      }
+    },
+    {
+      "name": "Fgridnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fgridnew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/fgridnew.json",
+          "src/main/resources/assets/w2d/models/block/fgridnew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fgridnew.json",
+          "src/main/resources/assets/w2d/blockstates/fgridnew.json",
+          "src/main/java/wdeco/block/FgridnewBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Fbagsnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fbagsnew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/fbagsnew.json",
+          "src/main/resources/assets/w2d/models/item/fbagsnew.json",
+          "src/main/java/wdeco/block/FbagsnewBlock.java",
+          "src/main/resources/assets/w2d/blockstates/fbagsnew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/fbagsnew.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamonew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamonew",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/DcamonewBlock.java",
+          "src/main/resources/assets/w2d/models/block/dcamonew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dcamonew.json",
+          "src/main/resources/assets/w2d/models/item/dcamonew.json",
+          "src/main/resources/assets/w2d/blockstates/dcamonew.json"
+        ]
+      }
+    },
+    {
+      "name": "Dgridnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dgridnew",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/DgridnewBlock.java",
+          "src/main/resources/assets/w2d/models/item/dgridnew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dgridnew.json",
+          "src/main/resources/assets/w2d/blockstates/dgridnew.json",
+          "src/main/resources/assets/w2d/models/block/dgridnew.json"
+        ]
+      }
+    },
+    {
+      "name": "Dbagsnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dbagsnew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/dbagsnew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/dbagsnew.json",
+          "src/main/java/wdeco/block/DbagsnewBlock.java",
+          "src/main/resources/assets/w2d/models/block/dbagsnew.json",
+          "src/main/resources/assets/w2d/blockstates/dbagsnew.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamonew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamonew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/scamonew.json",
+          "src/main/java/wdeco/block/ScamonewBlock.java",
+          "src/main/resources/assets/w2d/models/block/scamonew.json",
+          "src/main/resources/assets/w2d/blockstates/scamonew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/scamonew.json"
+        ]
+      }
+    },
+    {
+      "name": "Sgridnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sgridnew",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/sgridnew.json",
+          "src/main/resources/assets/w2d/models/block/sgridnew.json",
+          "src/main/resources/assets/w2d/models/item/sgridnew.json",
+          "src/main/java/wdeco/block/SgridnewBlock.java",
+          "src/main/resources/assets/w2d/blockstates/sgridnew.json"
+        ]
+      }
+    },
+    {
+      "name": "Sbagsnew",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sbagsnew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/sbagsnew.json",
+          "src/main/java/wdeco/block/SbagsnewBlock.java",
+          "src/main/resources/assets/w2d/blockstates/sbagsnew.json",
+          "src/main/resources/data/w2d/loot_table/blocks/sbagsnew.json",
+          "src/main/resources/assets/w2d/models/item/sbagsnew.json"
+        ]
+      }
+    },
+    {
+      "name": "WoodenGlass",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wooden_glass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/wooden_glass.json",
+          "src/main/resources/assets/w2d/models/block/wooden_glass.json",
+          "src/main/resources/assets/w2d/blockstates/wooden_glass.json",
+          "src/main/resources/data/w2d/loot_table/blocks/wooden_glass.json",
+          "src/main/java/wdeco/block/WoodenGlassBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Twigs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "twigs",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/TwigsBlock.java",
+          "src/main/resources/assets/w2d/models/block/twigs.json",
+          "src/main/resources/data/w2d/loot_table/blocks/twigs.json",
+          "src/main/resources/assets/w2d/blockstates/twigs.json",
+          "src/main/resources/assets/w2d/models/item/twigs.json"
+        ]
+      }
+    },
+    {
+      "name": "Table2",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "table_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/table_2.json",
+          "src/main/resources/assets/w2d/models/item/table_2.json",
+          "src/main/java/wdeco/block/Table2Block.java",
+          "src/main/resources/data/w2d/loot_table/blocks/table_2.json",
+          "src/main/resources/assets/w2d/blockstates/table_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Table3",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "table_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/loot_table/blocks/table_3.json",
+          "src/main/resources/assets/w2d/models/item/table_3.json",
+          "src/main/resources/assets/w2d/blockstates/table_3.json",
+          "src/main/java/wdeco/block/Table3Block.java",
+          "src/main/resources/assets/w2d/models/block/table_3.json"
+        ]
+      }
+    },
+    {
+      "name": "Pottedflower",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pottedflower",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/item/pottedflower.json",
+          "src/main/resources/assets/w2d/models/block/pottedflower.json",
+          "src/main/resources/data/w2d/loot_table/blocks/pottedflower.json",
+          "src/main/java/wdeco/block/PottedflowerBlock.java",
+          "src/main/resources/assets/w2d/blockstates/pottedflower.json"
+        ]
+      }
+    },
+    {
+      "name": "Tableleft",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tableleft",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/blockstates/tableleft.json",
+          "src/main/resources/data/w2d/loot_table/blocks/tableleft.json",
+          "src/main/resources/assets/w2d/models/block/tableleft.json",
+          "src/main/java/wdeco/block/TableleftBlock.java",
+          "src/main/resources/assets/w2d/models/item/tableleft.json"
+        ]
+      }
+    },
+    {
+      "name": "Tablecenter",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tablecenter",
+      "metadata": {
+        "files": [
+          "src/main/java/wdeco/block/TablecenterBlock.java",
+          "src/main/resources/assets/w2d/models/item/tablecenter.json",
+          "src/main/resources/data/w2d/loot_table/blocks/tablecenter.json",
+          "src/main/resources/assets/w2d/models/block/tablecenter.json",
+          "src/main/resources/assets/w2d/blockstates/tablecenter.json"
+        ]
+      }
+    },
+    {
+      "name": "Tableright",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tableright",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/tableright.json",
+          "src/main/java/wdeco/block/TablerightBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/tableright.json",
+          "src/main/resources/assets/w2d/blockstates/tableright.json",
+          "src/main/resources/assets/w2d/models/item/tableright.json"
+        ]
+      }
+    },
+    {
+      "name": "Bonerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bonerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/bonerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Barrelrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "barrelrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/barrelrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Sinkrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sinkrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/sinkrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Sinkwithwaterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sinkwithwaterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/sinkwithwaterrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Toiletrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "toiletrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/toiletrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Papersrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "papersrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/papersrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamorecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamorecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fcamorecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamostairsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamostairsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fcamostairsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamoslabrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamoslabrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fcamoslabrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamotrapdoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamotrapdoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fcamotrapdoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcamodoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcamodoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fcamodoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamorecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamorecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dcamorecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamostairsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamostairsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dcamostairsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamoslabrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamoslabrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dcamoslabrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamotrapdoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamotrapdoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dcamotrapdoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dcamodoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dcamodoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dcamodoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamorecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamorecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/scamorecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamostairsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamostairsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/scamostairsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamoslabrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamoslabrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/scamoslabrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamotrapdoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamotrapdoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/scamotrapdoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Scamodoorrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scamodoorrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/scamodoorrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Fgridrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fgridrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/fgridrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Dgridrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dgridrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/dgridrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Sgridrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sgridrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/sgridrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Bookrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bookrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/bookrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Tablerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tablerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/tablerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Table2recipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "table_2recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/table_2recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Table3recipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "table_3recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/table_3recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Tableleftrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tableleftrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/tableleftrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Tablecenterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tablecenterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/tablecenterrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Tablerightrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tablerightrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/tablerightrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Rocksrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rocksrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/rocksrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Twigsrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "twigsrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/w2d/recipe/twigsrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "WoodenPlanks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wooden_planks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/w2d/models/block/wooden_planks.json",
+          "src/main/resources/assets/w2d/models/item/wooden_planks.json",
+          "src/main/java/wdeco/block/WoodenPlanksBlock.java",
+          "src/main/resources/data/w2d/loot_table/blocks/wooden_planks.json",
+          "src/main/resources/assets/w2d/blockstates/wooden_planks.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:w2d:fcamo": [
+      "CUSTOM:Fcamo",
+      "CUSTOM:Fcamostairs",
+      "CUSTOM:Fcamoslab",
+      "CUSTOM:Fcamotrapdoor",
+      "CUSTOM:Fcamodoor",
+      "CUSTOM:Fcamosandbags"
+    ],
+    "ITEMS:w2d:scamo": [
+      "CUSTOM:Scamo",
+      "CUSTOM:Scamostairs",
+      "CUSTOM:Scamoslab",
+      "CUSTOM:Scamotrapdoor",
+      "CUSTOM:Scamodoor",
+      "CUSTOM:Scamosandbags"
+    ],
+    "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:Scamoslab",
+      "~CUSTOM:Dcamoslab",
+      "~CUSTOM:Fcamoslab"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:Scamostairs",
+      "~CUSTOM:Dcamostairs",
+      "~CUSTOM:Fcamostairs"
+    ],
+    "BLOCKS:w2d:dcamo": [
+      "CUSTOM:DCamo",
+      "CUSTOM:Dcamostairs",
+      "CUSTOM:Dcamoslab",
+      "CUSTOM:Dcamotrapdoor",
+      "CUSTOM:Dcamodoor",
+      "CUSTOM:Dcamosandbags"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:WarStuffIIBlocks": [
+      "Fcamo",
+      "Fcamostairs",
+      "Fcamoslab",
+      "Fcamotrapdoor",
+      "DCamo",
+      "Dcamostairs",
+      "Dcamoslab",
+      "Dcamotrapdoor",
+      "Scamo",
+      "Scamostairs",
+      "Scamoslab",
+      "Scamotrapdoor",
+      "FGrid",
+      "DGrid",
+      "SGrid",
+      "Fcamosandbags",
+      "Dcamosandbags",
+      "Scamosandbags",
+      "Fcamowindow",
+      "Dcamowindow",
+      "Scamowindow",
+      "Fcamonew",
+      "Fgridnew",
+      "Fbagsnew",
+      "Dcamonew",
+      "Dgridnew",
+      "Dbagsnew",
+      "Scamonew",
+      "Sgridnew",
+      "Sbagsnew",
+      "WoodenGlass",
+      "Fcamodoor",
+      "Dcamodoor",
+      "Scamodoor"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "block.w2d.f_grid": "Forest Grid",
+      "block.w2d.sgridnew.description_0": "16x16",
+      "item.w2d.cupwithcoffee": "Cup with coffee",
+      "block.w2d.rocks": "Rocks",
+      "block.w2d.cupwithcoffee": "Cup with coffee",
+      "block.w2d.dcamowindow": "Desert Camo Window",
+      "block.w2d.bone": "Bone",
+      "block.w2d.fcamodoor": "Forest Camo Door",
+      "block.w2d.table": "Table",
+      "block.w2d.generator": "Generator",
+      "block.w2d.sbagsnew.description_0": "16x16",
+      "item.w2d.wrench": "Wrench",
+      "item.w2d.book": "Book",
+      "block.w2d.tablecenter": "Table (Center)",
+      "item.w2d.candelabrum": "Candelabrum",
+      "item.w2d.candle": "Candle",
+      "item.w2d.scamonew": "Snow Camo Block",
+      "block.w2d.pottedflower": "Potted flower",
+      "block.w2d.dcamoslab": "Desert Camo Slab",
+      "item.w2d.cup": "Cup",
+      "block.w2d.fcamo": "Forest Camo Block",
+      "item.w2d.fcamonew": "Forest Camo Block",
+      "item.w2d.dcamonew": "Desert Camo Block",
+      "block.w2d.twigs": "Twigs",
+      "item.w2d.scamoslab": "Snow Camo Slab",
+      "block.w2d.table_2": "Table 2",
+      "block.w2d.table_3": "Table 3",
+      "item.w2d.toilet": "Toilet",
+      "block.w2d.stump": "Stump",
+      "block.w2d.fcamonew.description_0": "16x16",
+      "block.w2d.cup": "Cup",
+      "item.w2d.dcamowindow": "Desert Camo Window",
+      "item.w2d.sgridnew": "Snow Camo Grid",
+      "item.w2d.rocks": "Rocks",
+      "block.w2d.barrel": "Barrel",
+      "item.w2d.tableright": "Table (Right)",
+      "item.w2d.chair_2": "Chair 2",
+      "item.w2d.twigs": "Twigs",
+      "item.w2d.barrel": "Barrel",
+      "block.w2d.fcamowindow": "Forest Camo Window",
+      "block.w2d.fbagsnew": "Forest Camo Bags",
+      "item.w2d.kitchenstove": "Kitchen stove",
+      "block.w2d.fbagsnew.description_0": "16x16",
+      "item.w2d.dcamostairs": "Desert Camo Stairs",
+      "item.w2d.chair_1": "Chair 1",
+      "block.w2d.cupwithwater": "Cup with water",
+      "block.w2d.extinguisher": "Extinguisher",
+      "item.w2d.d_camo": "Desert Camo Block",
+      "block.w2d.radio": "Radio",
+      "item.w2d.table_3": "Table 3",
+      "item.w2d.table_2": "Table 2",
+      "block.w2d.dcamostairs": "Desert Camo Stairs",
+      "block.w2d.kitchenstove": "Kitchen stove",
+      "item.w2d.dcamodoor": "Desert Camo Door",
+      "item.w2d.table": "Table",
+      "item.w2d.brickshards": "Brick shards",
+      "block.w2d.book": "Book",
+      "item.w2d.generator": "Generator",
+      "block.w2d.fcamonew": "Forest Camo Block",
+      "item.w2d.radio": "Radio",
+      "itemGroup.w2d.war_stuff_ii_decorations": "WarStuff II - Decorations",
+      "item.w2d.pottedflower": "Potted flower",
+      "item.w2d.stump": "Stump",
+      "item.w2d.dgridnew": "Desert Camo Grid",
+      "block.w2d.fgridnew.description_0": "16x16",
+      "item_group.w2d.war_stuff_ii_blocks": "WarStuff II Decorations - Camo Blocks",
+      "item.w2d.cupwithwater": "Cup with water",
+      "item.w2d.fcamowindow": "Forest Camo Window",
+      "block.w2d.wrench": "Wrench",
+      "block.w2d.dgridnew.description_0": "16x16",
+      "item.w2d.fbagsnew": "Forest Camo Bags",
+      "block.w2d.dbagsnew.description_0": "16x16",
+      "block.w2d.scamostairs": "Snow Camo Stairs",
+      "item.w2d.canister": "Canister",
+      "block.w2d.scamosandbags": "Snow Camo Sandbags",
+      "block.w2d.wooden_planks": "Wooden Planks",
+      "block.w2d.fcamoslab": "Forest Camo Slab",
+      "block.w2d.candle": "Candle",
+      "item.w2d.sinkwithwater": "Sink with water",
+      "item.w2d.fcamotrapdoor": "Forest Camo Trapdoor",
+      "block.w2d.d_camo": "Desert Camo Block",
+      "block.w2d.chair_1": "Chair 1",
+      "block.w2d.sinkwithwater": "Sink with water",
+      "item.w2d.sbagsnew": "Snow Camo Bags",
+      "block.w2d.scamodoor": "Snow Camo Door",
+      "block.w2d.chair_2": "Chair 2",
+      "item.w2d.dbagsnew": "Desert Camo Bags",
+      "item.w2d.fcamostairs": "Forest Camo Stairs",
+      "item.w2d.scamodoor": "Snow Camo Door",
+      "block.w2d.bench": "Bench",
+      "block.w2d.tableleft": "Table (Left)",
+      "item.w2d.f_grid": "Forest Grid",
+      "item.w2d.fcamosandbags": "Forest Camo Sandbags",
+      "block.w2d.fcamosandbags": "Forest Camo Sandbags",
+      "item.w2d.fcamoslab": "Forest Camo Slab",
+      "block.w2d.sbagsnew": "Snow Camo Bags",
+      "block.w2d.dcamosandbags": "Desert Camo Sandbags",
+      "block.w2d.tv": "TV",
+      "item.w2d.dcamotrapdoor": "Desert Camo Trapdoor",
+      "block.w2d.dcamotrapdoor": "Desert Camo Trapdoor",
+      "item.w2d.d_grid": "Desert Grid",
+      "block.w2d.gas_cylinder": "Gas Cylinder",
+      "block.w2d.dcamodoor": "Desert Camo Door",
+      "item.w2d.wall_candelabra": "Wall Candelabra",
+      "block.w2d.fcamotrapdoor": "Forest Camo Trapdoor",
+      "block.w2d.brickshards": "Brick shards",
+      "block.w2d.fgridnew": "Forest Camo Grid",
+      "block.w2d.dgridnew": "Desert Camo Grid",
+      "block.w2d.wooden_crate": "Wooden Crate",
+      "item.w2d.dcamosandbags": "Desert Camo Sandbags",
+      "item.w2d.extinguisher": "Extinguisher",
+      "item.w2d.sink": "Sink",
+      "block.w2d.fcamostairs": "Forest Camo Stairs",
+      "block.w2d.dcamonew.description_0": "16x16",
+      "block.w2d.dbagsnew": "Desert Camo Bags",
+      "item.w2d.fcamo": "Forest Camo Block",
+      "item.w2d.tablecenter": "Table (Center)",
+      "block.w2d.tableright": "Table (Right)",
+      "block.w2d.scamonew.description_0": "16x16",
+      "block.w2d.scamonew": "Snow Camo Block",
+      "block.w2d.candelabrum": "Candelabrum",
+      "item.w2d.fcamodoor": "Forest Camo Door",
+      "block.w2d.sink": "Sink",
+      "block.w2d.canister": "Canister",
+      "block.w2d.wooden_glass": "Wooden Window",
+      "block.w2d.papers": "Papers",
+      "block.w2d.toilet": "Toilet",
+      "block.w2d.scamo": "Snow Camo Block",
+      "item.w2d.s_grid": "Snow Grid",
+      "block.w2d.d_grid": "Desert Grid",
+      "item.w2d.dcamoslab": "Desert Camo Slab",
+      "item.w2d.bench": "Bench",
+      "block.w2d.scamoslab": "Snow Camo Slab",
+      "item.w2d.wooden_glass": "Wooden Window",
+      "item.w2d.bone": "Bone",
+      "item.w2d.wooden_crate": "Wooden Crate",
+      "item.w2d.scamowindow": "Snow Camo Window",
+      "item.w2d.switch": "Switch",
+      "item.w2d.scamo": "Snow Camo Block",
+      "item.w2d.gas_cylinder": "Gas Cylinder",
+      "block.w2d.s_grid": "Snow Grid",
+      "item.w2d.papers": "Papers",
+      "block.w2d.dcamonew": "Desert Camo Block",
+      "block.w2d.sgridnew": "Snow Camo Grid",
+      "item.w2d.scamotrapdoor": "Snow Camo Trapdoor",
+      "item.w2d.tv": "TV",
+      "itemGroup.w2d.war_stuff_ii_blocks": "WarStuff II Decorations - Camo Blocks",
+      "block.w2d.scamowindow": "Snow Camo Window",
+      "item_group.w2d.war_stuff_ii_decorations": "WarStuff II - Decorations",
+      "item.w2d.scamostairs": "Snow Camo Stairs",
+      "item.w2d.scamosandbags": "Snow Camo Sandbags",
+      "item.w2d.fgridnew": "Forest Camo Grid",
+      "block.w2d.wall_candelabra": "Wall Candelabra",
+      "block.w2d.switch": "Switch",
+      "item.w2d.tableleft": "Table (Left)",
+      "block.w2d.scamotrapdoor": "Snow Camo Trapdoor"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "w2d",
+    "modName": "w2d",
+    "version": "1.2.8",
+    "description": "Welcome to the remaster of WarStuff II - Decorations!",
+    "author": "Ocle_42",
+    "websiteURL": "https://www.curseforge.com/minecraft/mc-mods/warstuff-legacy-blocks-decorations",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "warstuff2decologo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "You can use this mod for your modpack.",
+    "modElementsPackage": "wdeco"
+  },
+  "mcreatorVersion": 202500113416
+}
